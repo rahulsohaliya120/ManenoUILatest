@@ -1,0 +1,48 @@
+{
+  "name": "ManenoUI",
+  "version": "0.3.4",
+  "summary": "UI elements",
+  "description": "The most beautifull UI for the application. Buttons, fonts and colors",
+  "homepage": "https://Antalinka@bitbucket.org/maneno/maneno-v2-ui-kit.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Antalinka": "yantalinka@gmail.com"
+  },
+  "source": {
+    "git": "https://Antalinka@bitbucket.org/maneno/maneno-v2-ui-kit.git",
+    "tag": "0.3.4"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "swift_versions": "4.0",
+  "source_files": [
+    "ManenoUI/Classes/**/*.{swift,h,m}",
+    "Utils/**/*.{swift,h,m}"
+  ],
+  "resources": [
+    "Resources/**/*.{storyboard,xib}",
+    "ManenoUI/Classes/**/*.{storyboard,xib}"
+  ],
+  "pod_target_xcconfig": {
+    "DEFINES_MODULE": "YES"
+  },
+  "resource_bundles": {
+    "ManenoUI": [
+      "Resources/**/*.{xcassets,json,png,jpg,jpeg,plist,ttf}",
+      "ManenoUI/Classes/**/*.{xcassets,json,png,jpg,jpeg,plist}"
+    ]
+  },
+  "dependencies": {
+    "ManenoAccessibility": [
+
+    ],
+    "Texture": [
+
+    ]
+  },
+  "swift_version": "4.0"
+}

@@ -1,0 +1,108 @@
+{
+  "" : {
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility-master.dia",
+    "emit-module-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility-master-emit-module.dia",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility-master.swiftdeps"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/AccessibilitiesFontMetrics.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilitiesFontMetrics~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/AccessibilityHandler.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AccessibilityHandler~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/AcccessibleContentView.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/AcccessibleContentView~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/Data+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/Data+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/String+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/String+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/UIFont+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIFont+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/UIKit+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIKit+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/UISlider+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UISlider+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/Extensions/UIViewController+ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/UIViewController+ManenoAccessibility~partial.swiftmodule"
+  },
+  "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/Pods/ManenoAccessibility/ManenoAccessibility/Classes/ManenoAccessibility.swift" : {
+    "const-values" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.d",
+    "diagnostics" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.o",
+    "llvm-bc" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.bc",
+    "object" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.o",
+    "swift-dependencies" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoAccessibility.build/Objects-normal/x86_64/ManenoAccessibility~partial.swiftmodule"
+  }
+}

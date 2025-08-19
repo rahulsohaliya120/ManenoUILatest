@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "manenoUI_dashboard_icon_accessibility.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

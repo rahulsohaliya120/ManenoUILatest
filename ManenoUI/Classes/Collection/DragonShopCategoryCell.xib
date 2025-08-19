@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="DragonShopCategoryCell" id="Zlg-ol-KTi" customClass="DragonShopCategoryCell" customModule="ManenoUI" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="204" height="282"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="tai-Mj-Utu">
+                <rect key="frame" x="0.0" y="0.0" width="204" height="282"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VQq-ag-DM9">
+                        <rect key="frame" x="0.0" y="0.0" width="204" height="282"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Qfo-Ge-dRT">
+                                <rect key="frame" x="0.0" y="0.0" width="204" height="282"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" minimumFontSize="6" adjustsFontForContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="XVI-30-FlD">
+                                <rect key="frame" x="1" y="255.5" width="202" height="16.5"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="lessThanOrEqual" constant="41" id="Ue0-vU-PAh"/>
+                                </constraints>
+                                <attributedString key="attributedText">
+                                    <fragment content="some yhfjvj vjvjvjv">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                            <font key="NSFont" metaFont="system" size="17"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="truncatingTail" baseWritingDirection="natural" lineHeightMultiple="0.80000000000000004" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view hidden="YES" alpha="0.40000000596046448" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="fyh-6A-uG8">
+                                <rect key="frame" x="0.0" y="0.0" width="204" height="282"/>
+                                <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Qfo-Ge-dRT" firstAttribute="top" secondItem="VQq-ag-DM9" secondAttribute="top" id="8kN-xg-3Z4"/>
+                            <constraint firstItem="fyh-6A-uG8" firstAttribute="leading" secondItem="VQq-ag-DM9" secondAttribute="leading" id="9Eg-oa-u0M"/>
+                            <constraint firstAttribute="bottom" secondItem="Qfo-Ge-dRT" secondAttribute="bottom" id="QVH-8O-Xob"/>
+                            <constraint firstItem="Qfo-Ge-dRT" firstAttribute="leading" secondItem="VQq-ag-DM9" secondAttribute="leading" id="QwM-Yx-n6K"/>
+                            <constraint firstAttribute="trailing" secondItem="XVI-30-FlD" secondAttribute="trailing" constant="1" id="alQ-kW-cPb"/>
+                            <constraint firstItem="XVI-30-FlD" firstAttribute="leading" secondItem="VQq-ag-DM9" secondAttribute="leading" constant="1" id="cx9-Qd-Qj6"/>
+                            <constraint firstItem="fyh-6A-uG8" firstAttribute="top" secondItem="VQq-ag-DM9" secondAttribute="top" id="eSa-36-mZv"/>
+                            <constraint firstAttribute="trailing" secondItem="fyh-6A-uG8" secondAttribute="trailing" id="gq5-ez-gb4"/>
+                            <constraint firstAttribute="bottom" secondItem="fyh-6A-uG8" secondAttribute="bottom" id="i9m-OC-3ci"/>
+                            <constraint firstAttribute="bottom" secondItem="XVI-30-FlD" secondAttribute="bottom" constant="10" id="ud2-uh-jEN"/>
+                            <constraint firstAttribute="trailing" secondItem="Qfo-Ge-dRT" secondAttribute="trailing" id="ymg-SB-35c"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="VQq-ag-DM9" secondAttribute="trailing" id="DBt-WA-Cbp"/>
+                    <constraint firstItem="VQq-ag-DM9" firstAttribute="top" secondItem="tai-Mj-Utu" secondAttribute="top" id="LbH-U2-MmS"/>
+                    <constraint firstAttribute="bottom" secondItem="VQq-ag-DM9" secondAttribute="bottom" id="Nci-R3-9YA"/>
+                    <constraint firstItem="VQq-ag-DM9" firstAttribute="leading" secondItem="tai-Mj-Utu" secondAttribute="leading" id="cAk-Tn-zQ3"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <size key="customSize" width="204" height="282"/>
+            <connections>
+                <outlet property="categoryImageView" destination="Qfo-Ge-dRT" id="f96-FJ-BKc"/>
+                <outlet property="categoryNameLabel" destination="XVI-30-FlD" id="i7o-I6-3gz"/>
+                <outlet property="containerView" destination="VQq-ag-DM9" id="4rg-NH-iN2"/>
+                <outlet property="unselectedMaskView" destination="fyh-6A-uG8" id="i5z-sW-hFL"/>
+            </connections>
+            <point key="canvasLocation" x="556.52173913043487" y="196.20535714285714"/>
+        </collectionViewCell>
+    </objects>
+</document>

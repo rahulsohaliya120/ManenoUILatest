@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Baloo-Regular.ttf">
+            <string>Baloo</string>
+        </array>
+        <array key="Montserrat-Regular.ttf">
+            <string>Montserrat-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="DragonShopItemCell" id="gTV-IL-0wX" customClass="DragonShopItemCell" customModule="ManenoUI" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="120" height="114"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="120" height="114"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wDC-pc-Qeo">
+                        <rect key="frame" x="6" y="3" width="108" height="108"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="2y0-pd-uRX">
+                                <rect key="frame" x="35" y="17" width="38" height="38"/>
+                            </imageView>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7oX-ni-6EK" customClass="RoundedView" customModule="ManenoUI" customModuleProvider="target">
+                                <rect key="frame" x="12" y="12" width="25" height="25"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" minimumFontSize="9" translatesAutoresizingMaskIntoConstraints="NO" id="Uvg-va-hfP">
+                                        <rect key="frame" x="2" y="2" width="21" height="21"/>
+                                        <fontDescription key="fontDescription" name="Baloo" family="Baloo" pointSize="28"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" name="manenoUI_color_manenoBlueLight"/>
+                                <constraints>
+                                    <constraint firstItem="Uvg-va-hfP" firstAttribute="top" secondItem="7oX-ni-6EK" secondAttribute="top" constant="2" id="1bb-uK-0ZX"/>
+                                    <constraint firstItem="Uvg-va-hfP" firstAttribute="centerY" secondItem="7oX-ni-6EK" secondAttribute="centerY" id="2rW-DL-qrG"/>
+                                    <constraint firstItem="Uvg-va-hfP" firstAttribute="centerX" secondItem="7oX-ni-6EK" secondAttribute="centerX" id="51h-bn-QfB"/>
+                                    <constraint firstItem="Uvg-va-hfP" firstAttribute="leading" secondItem="7oX-ni-6EK" secondAttribute="leading" constant="2" id="5EH-Yg-ZgK"/>
+                                    <constraint firstAttribute="width" secondItem="7oX-ni-6EK" secondAttribute="height" multiplier="1:1" id="jCw-Uc-Hc6"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="4dq-rk-dq5">
+                                <rect key="frame" x="70.5" y="67" width="21.5" height="29"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="4dq-rk-dq5" secondAttribute="height" multiplier="3:4" id="jwL-lb-6sf"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="D1m-km-4uq" customClass="RoundedView" customModule="ManenoUI" customModuleProvider="target">
+                                <rect key="frame" x="78" y="57.5" width="20" height="20"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="7" translatesAutoresizingMaskIntoConstraints="NO" id="ac6-PI-xTs">
+                                        <rect key="frame" x="2" y="2" width="16" height="16"/>
+                                        <fontDescription key="fontDescription" name="Baloo" family="Baloo" pointSize="13"/>
+                                        <color key="textColor" name="manenoUI_color_orange"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="ac6-PI-xTs" firstAttribute="top" secondItem="D1m-km-4uq" secondAttribute="top" constant="2" id="FKw-x5-o0i"/>
+                                    <constraint firstItem="ac6-PI-xTs" firstAttribute="leading" secondItem="D1m-km-4uq" secondAttribute="leading" constant="2" id="TN5-6B-qRw"/>
+                                    <constraint firstItem="ac6-PI-xTs" firstAttribute="centerX" secondItem="D1m-km-4uq" secondAttribute="centerX" id="aHg-0j-TuK"/>
+                                    <constraint firstAttribute="width" secondItem="D1m-km-4uq" secondAttribute="height" multiplier="1:1" id="tjD-gZ-rGe"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="20" id="xfR-SH-aj9"/>
+                                    <constraint firstItem="ac6-PI-xTs" firstAttribute="centerY" secondItem="D1m-km-4uq" secondAttribute="centerY" id="xlo-Pp-SG9"/>
+                                </constraints>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="MpU-JF-e02">
+                                <rect key="frame" x="16" y="50" width="46.5" height="46"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="2re-fa-EgV">
+                                        <rect key="frame" x="0.0" y="0.0" width="46.5" height="46"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="Apple" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sup-RU-zv2">
+                                                <rect key="frame" x="0.0" y="0.0" width="46.5" height="46"/>
+                                                <fontDescription key="fontDescription" name="Baloo" family="Baloo" pointSize="28"/>
+                                                <color key="textColor" name="manenoUI_color_manenoTextPrimary"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="999" text="Common" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="9" adjustsFontForContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Vau-d9-8hZ">
+                                        <rect key="frame" x="0.0" y="0.0" width="46.5" height="12"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="12" id="Zsx-MC-smJ"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="17"/>
+                                        <color key="textColor" name="manenoUI_color_manenoBlueLight"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="MpU-JF-e02" firstAttribute="top" secondItem="2y0-pd-uRX" secondAttribute="bottom" constant="-5" id="4U4-XK-bxH"/>
+                            <constraint firstAttribute="trailing" secondItem="4dq-rk-dq5" secondAttribute="trailing" constant="16" id="7Z4-yr-eC0"/>
+                            <constraint firstItem="4dq-rk-dq5" firstAttribute="width" secondItem="wDC-pc-Qeo" secondAttribute="width" multiplier="0.2" id="AFT-dA-egp"/>
+                            <constraint firstAttribute="bottom" secondItem="4dq-rk-dq5" secondAttribute="bottom" constant="12" id="LgO-QA-AsU"/>
+                            <constraint firstItem="4dq-rk-dq5" firstAttribute="leading" secondItem="MpU-JF-e02" secondAttribute="trailing" constant="8" id="TzE-qY-pv8"/>
+                            <constraint firstItem="7oX-ni-6EK" firstAttribute="leading" secondItem="wDC-pc-Qeo" secondAttribute="leading" constant="12" id="V1l-f7-yTH"/>
+                            <constraint firstItem="MpU-JF-e02" firstAttribute="leading" secondItem="wDC-pc-Qeo" secondAttribute="leading" constant="16" id="aog-z1-CiO"/>
+                            <constraint firstItem="7oX-ni-6EK" firstAttribute="width" secondItem="wDC-pc-Qeo" secondAttribute="width" multiplier="0.23" id="eP6-jm-unW"/>
+                            <constraint firstItem="7oX-ni-6EK" firstAttribute="top" secondItem="wDC-pc-Qeo" secondAttribute="top" constant="12" id="hFB-jo-feW"/>
+                            <constraint firstItem="4dq-rk-dq5" firstAttribute="centerY" secondItem="D1m-km-4uq" secondAttribute="bottom" constant="4" id="inI-Se-Jg9"/>
+                            <constraint firstItem="2y0-pd-uRX" firstAttribute="width" secondItem="wDC-pc-Qeo" secondAttribute="width" multiplier="0.35" id="jke-Hm-Nvf"/>
+                            <constraint firstItem="2y0-pd-uRX" firstAttribute="height" secondItem="wDC-pc-Qeo" secondAttribute="height" multiplier="0.35" id="kBL-rS-A6P"/>
+                            <constraint firstAttribute="bottom" secondItem="MpU-JF-e02" secondAttribute="bottom" constant="12" id="lMI-7x-8Pf"/>
+                            <constraint firstItem="2y0-pd-uRX" firstAttribute="centerY" secondItem="wDC-pc-Qeo" secondAttribute="centerY" constant="-18" id="lV9-zs-NPu"/>
+                            <constraint firstAttribute="width" secondItem="wDC-pc-Qeo" secondAttribute="height" id="nan-Ht-zq4"/>
+                            <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="D1m-km-4uq" secondAttribute="trailing" constant="5" id="sXU-i2-Cim"/>
+                            <constraint firstItem="D1m-km-4uq" firstAttribute="leading" secondItem="4dq-rk-dq5" secondAttribute="centerX" constant="-3" id="uKc-OP-8sa"/>
+                            <constraint firstItem="2y0-pd-uRX" firstAttribute="centerX" secondItem="wDC-pc-Qeo" secondAttribute="centerX" id="xbP-7e-yIv"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <integer key="value" value="28"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="wDC-pc-Qeo" firstAttribute="width" secondItem="gTV-IL-0wX" secondAttribute="width" multiplier="0.9" id="cy3-Pk-aAc"/>
+                <constraint firstItem="wDC-pc-Qeo" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="nfW-A3-2zT"/>
+                <constraint firstItem="wDC-pc-Qeo" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="tVI-0E-9mx"/>
+            </constraints>
+            <size key="customSize" width="280" height="268"/>
+            <connections>
+                <outlet property="coinCountLabel" destination="ac6-PI-xTs" id="l5B-IJ-hQl"/>
+                <outlet property="coinCountView" destination="D1m-km-4uq" id="NtW-Ei-z3P"/>
+                <outlet property="coinImageView" destination="4dq-rk-dq5" id="Miq-iX-ATA"/>
+                <outlet property="containerView" destination="wDC-pc-Qeo" id="UDa-nj-eea"/>
+                <outlet property="itemCountLabel" destination="Uvg-va-hfP" id="E9B-Fr-ndz"/>
+                <outlet property="itemCountView" destination="7oX-ni-6EK" id="ED6-wh-VXi"/>
+                <outlet property="itemImageView" destination="2y0-pd-uRX" id="xYa-2w-JRo"/>
+                <outlet property="itemNameLabel" destination="sup-RU-zv2" id="ibK-2Y-IaR"/>
+                <outlet property="itemTypeLabel" destination="Vau-d9-8hZ" id="ctl-We-Isq"/>
+            </connections>
+            <point key="canvasLocation" x="-37.681159420289859" y="182.14285714285714"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="manenoUI_color_manenoBlueLight">
+            <color red="0.2196078431372549" green="0.65098039215686276" blue="0.87058823529411766" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="manenoUI_color_manenoTextPrimary">
+            <color red="0.0039215686274509803" green="0.19607843137254902" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="manenoUI_color_orange">
+            <color red="0.84299999475479126" green="0.3529999852180481" blue="0.10199999809265137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

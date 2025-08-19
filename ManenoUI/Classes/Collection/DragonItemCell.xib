@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="cell" id="fv6-3T-f1k" customClass="DragonItemCell" customModule="ManenoUI" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="74" height="82"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="BcQ-0N-Zkh">
+                <rect key="frame" x="0.0" y="0.0" width="74" height="82"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AS9-Dp-Eq7" customClass="RoundedBackgroundContentView" customModule="ManenoUI" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="18" width="62" height="64"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="EKj-s8-0JM">
+                        <rect key="frame" x="8" y="26" width="46" height="48"/>
+                    </imageView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="EKj-s8-0JM" firstAttribute="trailing" secondItem="AS9-Dp-Eq7" secondAttribute="trailing" constant="-8" id="9nV-Yx-IXk"/>
+                    <constraint firstItem="AS9-Dp-Eq7" firstAttribute="top" secondItem="BcQ-0N-Zkh" secondAttribute="top" constant="18" id="RCL-xd-M9e"/>
+                    <constraint firstAttribute="trailing" secondItem="AS9-Dp-Eq7" secondAttribute="trailing" constant="12" id="Vcf-TR-IV1"/>
+                    <constraint firstItem="EKj-s8-0JM" firstAttribute="leading" secondItem="AS9-Dp-Eq7" secondAttribute="leading" constant="8" id="dMB-j3-jTl"/>
+                    <constraint firstAttribute="bottom" secondItem="AS9-Dp-Eq7" secondAttribute="bottom" id="izL-z8-LSH"/>
+                    <constraint firstItem="EKj-s8-0JM" firstAttribute="bottom" secondItem="AS9-Dp-Eq7" secondAttribute="bottom" constant="-8" id="tup-vu-BwD"/>
+                    <constraint firstItem="EKj-s8-0JM" firstAttribute="top" secondItem="AS9-Dp-Eq7" secondAttribute="top" constant="8" id="uRM-u3-le3"/>
+                    <constraint firstItem="AS9-Dp-Eq7" firstAttribute="leading" secondItem="BcQ-0N-Zkh" secondAttribute="leading" id="wzf-k2-TEm"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <size key="customSize" width="100" height="115"/>
+            <connections>
+                <outlet property="itemIcon" destination="EKj-s8-0JM" id="Z7o-fM-s2Q"/>
+                <outlet property="roundedBackground" destination="AS9-Dp-Eq7" id="Tx5-xg-qS9"/>
+            </connections>
+            <point key="canvasLocation" x="-7.2463768115942031" y="29.464285714285712"/>
+        </collectionViewCell>
+    </objects>
+</document>

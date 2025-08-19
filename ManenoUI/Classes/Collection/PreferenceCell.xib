@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PreferenceCell" id="tAE-kC-A7J" customClass="PreferenceCell" customModule="ManenoUI" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="197" height="59"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="c0M-fm-bhf">
+                <rect key="frame" x="0.0" y="0.0" width="197" height="59"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AhR-KA-QYx">
+                        <rect key="frame" x="0.0" y="0.0" width="197" height="59"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dCf-Vo-ZY1">
+                                <rect key="frame" x="77.5" y="19" width="42" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" name="manenoUI_color_manenoTextPrimary"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.83529411764705885" green="0.92549019607843142" blue="0.97254901960784312" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="dCf-Vo-ZY1" firstAttribute="centerX" secondItem="AhR-KA-QYx" secondAttribute="centerX" id="cCp-Qq-lhL"/>
+                            <constraint firstItem="dCf-Vo-ZY1" firstAttribute="centerY" secondItem="AhR-KA-QYx" secondAttribute="centerY" id="sxh-vH-87J"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="AhR-KA-QYx" secondAttribute="bottom" id="Me5-Oe-1Tv"/>
+                    <constraint firstItem="AhR-KA-QYx" firstAttribute="leading" secondItem="c0M-fm-bhf" secondAttribute="leading" id="TaF-u9-BYt"/>
+                    <constraint firstAttribute="trailing" secondItem="AhR-KA-QYx" secondAttribute="trailing" id="gVL-kU-ndP"/>
+                    <constraint firstItem="AhR-KA-QYx" firstAttribute="top" secondItem="c0M-fm-bhf" secondAttribute="top" id="gZ0-UY-Taw"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <size key="customSize" width="197" height="59"/>
+            <connections>
+                <outlet property="textLabel" destination="dCf-Vo-ZY1" id="iTd-wr-kEV"/>
+            </connections>
+            <point key="canvasLocation" x="263.04347826086956" y="62.611607142857139"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="manenoUI_color_manenoTextPrimary">
+            <color red="0.0039215686274509803" green="0.19607843137254902" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Baloo-Regular.ttf">
+            <string>Baloo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="RewardCountView" customModule="ManenoUI" customModuleProvider="target">
+            <connections>
+                <outlet property="contentView" destination="Fyu-Br-GGg" id="Awy-II-B84"/>
+                <outlet property="countLabel" destination="RPR-G4-1u7" id="DoY-U2-hV6"/>
+                <outlet property="countView" destination="UUr-rD-phl" id="mDu-yd-wSx"/>
+                <outlet property="imageView" destination="hIF-Ff-v8G" id="D9h-LN-FWz"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="3KB-zl-JcP">
+            <rect key="frame" x="0.0" y="0.0" width="330" height="276"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Fyu-Br-GGg">
+                    <rect key="frame" x="0.0" y="0.0" width="330" height="276"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="hIF-Ff-v8G">
+                            <rect key="frame" x="5" y="5" width="320" height="266"/>
+                        </imageView>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="UUr-rD-phl" customClass="RoundedView" customModule="ManenoUI" customModuleProvider="target">
+                            <rect key="frame" x="220.66666666666666" y="166.66666666666666" width="124.33333333333334" height="124.33333333333334"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="7" translatesAutoresizingMaskIntoConstraints="NO" id="RPR-G4-1u7">
+                                    <rect key="frame" x="2" y="2" width="120.33333333333333" height="120.33333333333333"/>
+                                    <fontDescription key="fontDescription" name="Baloo" family="Baloo" pointSize="13"/>
+                                    <color key="textColor" name="manenoUI_color_orange"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="RPR-G4-1u7" secondAttribute="bottom" constant="2" id="23E-U8-hjA"/>
+                                <constraint firstItem="RPR-G4-1u7" firstAttribute="top" secondItem="UUr-rD-phl" secondAttribute="top" constant="2" id="BqN-B1-E0h"/>
+                                <constraint firstItem="RPR-G4-1u7" firstAttribute="leading" secondItem="UUr-rD-phl" secondAttribute="leading" constant="2" id="WCY-jA-Fhc"/>
+                                <constraint firstAttribute="width" secondItem="UUr-rD-phl" secondAttribute="height" multiplier="1:1" id="giJ-cv-sig"/>
+                                <constraint firstAttribute="trailing" secondItem="RPR-G4-1u7" secondAttribute="trailing" constant="2" id="yuc-tt-81D"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="hIF-Ff-v8G" firstAttribute="top" secondItem="Fyu-Br-GGg" secondAttribute="top" constant="5" id="8rq-Bl-mp2"/>
+                        <constraint firstAttribute="bottom" secondItem="hIF-Ff-v8G" secondAttribute="bottom" constant="5" id="8xP-9v-aBu"/>
+                        <constraint firstAttribute="top" secondItem="hIF-Ff-v8G" secondAttribute="top" constant="-5" id="9Op-bi-7qf"/>
+                        <constraint firstAttribute="bottom" secondItem="UUr-rD-phl" secondAttribute="bottom" constant="-15" id="RY1-WJ-Ljk"/>
+                        <constraint firstAttribute="trailing" secondItem="hIF-Ff-v8G" secondAttribute="trailing" constant="5" id="f0D-A5-Q4c"/>
+                        <constraint firstAttribute="trailing" secondItem="UUr-rD-phl" secondAttribute="trailing" constant="-15" id="fId-wU-VR3"/>
+                        <constraint firstItem="hIF-Ff-v8G" firstAttribute="leading" secondItem="Fyu-Br-GGg" secondAttribute="leading" constant="5" id="nPy-su-ec0"/>
+                        <constraint firstAttribute="bottom" secondItem="UUr-rD-phl" secondAttribute="bottom" constant="-15" id="pmw-h4-6g3"/>
+                        <constraint firstItem="UUr-rD-phl" firstAttribute="height" secondItem="Fyu-Br-GGg" secondAttribute="height" multiplier="0.45" id="xFx-P4-Liz"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Ux3-y1-ghl"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Fyu-Br-GGg" secondAttribute="trailing" id="3eJ-ug-QaN"/>
+                <constraint firstItem="Fyu-Br-GGg" firstAttribute="top" secondItem="3KB-zl-JcP" secondAttribute="top" id="3mW-Kr-W0c"/>
+                <constraint firstAttribute="bottom" secondItem="Fyu-Br-GGg" secondAttribute="bottom" id="dRq-np-rm4"/>
+                <constraint firstItem="Fyu-Br-GGg" firstAttribute="leading" secondItem="3KB-zl-JcP" secondAttribute="leading" id="lcg-81-3i7"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-51.908396946564885" y="341.54929577464793"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="manenoUI_color_orange">
+            <color red="0.84299999475479126" green="0.3529999852180481" blue="0.10199999809265137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

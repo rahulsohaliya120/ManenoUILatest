@@ -1,0 +1,9 @@
+
+
+
+
+class ManenoAccessibility {
+    func doNothing() {
+        
+    }
+}

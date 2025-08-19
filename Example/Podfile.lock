@@ -1,0 +1,78 @@
+PODS:
+  - lottie-ios (3.2.3)
+  - ManenoAccessibility (1.0.4)
+  - ManenoUI (0.3.4):
+    - ManenoAccessibility
+    - Texture
+  - PINCache (3.0.1):
+    - PINCache/Arc-exception-safe (= 3.0.1)
+    - PINCache/Core (= 3.0.1)
+  - PINCache/Arc-exception-safe (3.0.1):
+    - PINCache/Core
+  - PINCache/Core (3.0.1):
+    - PINOperation (~> 1.2.0)
+  - PINOperation (1.2)
+  - PINRemoteImage/Core (3.0.1):
+    - PINOperation
+  - PINRemoteImage/iOS (3.0.1):
+    - PINRemoteImage/Core
+  - PINRemoteImage/PINCache (3.0.1):
+    - PINCache (~> 3.0.1)
+    - PINRemoteImage/Core
+  - Texture (3.0.0):
+    - Texture/AssetsLibrary (= 3.0.0)
+    - Texture/Core (= 3.0.0)
+    - Texture/MapKit (= 3.0.0)
+    - Texture/Photos (= 3.0.0)
+    - Texture/PINRemoteImage (= 3.0.0)
+    - Texture/Video (= 3.0.0)
+  - Texture/AssetsLibrary (3.0.0):
+    - Texture/Core
+  - Texture/Core (3.0.0)
+  - Texture/MapKit (3.0.0):
+    - Texture/Core
+  - Texture/Photos (3.0.0):
+    - Texture/Core
+  - Texture/PINRemoteImage (3.0.0):
+    - PINRemoteImage/iOS (~> 3.0.0)
+    - PINRemoteImage/PINCache
+    - Texture/Core
+  - Texture/Video (3.0.0):
+    - Texture/Core
+
+DEPENDENCIES:
+  - lottie-ios
+  - ManenoAccessibility (from `https://bitbucket.org/maneno/maneno-accessibility.git`)
+  - ManenoUI (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - lottie-ios
+    - PINCache
+    - PINOperation
+    - PINRemoteImage
+    - Texture
+
+EXTERNAL SOURCES:
+  ManenoAccessibility:
+    :git: https://bitbucket.org/maneno/maneno-accessibility.git
+  ManenoUI:
+    :path: "../"
+
+CHECKOUT OPTIONS:
+  ManenoAccessibility:
+    :commit: 7a694c983fc7ebd155fb32057b5d01c9266c930b
+    :git: https://bitbucket.org/maneno/maneno-accessibility.git
+
+SPEC CHECKSUMS:
+  lottie-ios: c058aeafa76daa4cf64d773554bccc8385d0150e
+  ManenoAccessibility: a0189604fedbd3539ca8fe899927f06b3fb86d51
+  ManenoUI: 1c7194d58df536dbbc4bd00c95086f235b176088
+  PINCache: ee3c4abadd09970a61cdda0cfc345e69a3d75b26
+  PINOperation: 3a967a927e7867e61976c6cc23e5770416449fbc
+  PINRemoteImage: 3b7cedb118c2d357f87e9eabc7c81ba0202cb236
+  Texture: 2f109e937850d94d1d07232041c9c7313ccddb81
+
+PODFILE CHECKSUM: 89e5472dc7b250a8e60b3d6b1dfff74815990cfe
+
+COCOAPODS: 1.11.3

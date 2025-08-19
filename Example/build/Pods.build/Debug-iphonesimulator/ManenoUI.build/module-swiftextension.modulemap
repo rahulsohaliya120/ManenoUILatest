@@ -1,0 +1,5 @@
+
+module ManenoUI.Swift {
+  header "ManenoUI-Swift.h"
+  requires objc
+}

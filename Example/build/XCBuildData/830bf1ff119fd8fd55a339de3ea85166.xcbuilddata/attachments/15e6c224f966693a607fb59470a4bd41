@@ -1,0 +1,4 @@
+
+module ManenoAccessibility.__Swift {
+  exclude header "ManenoAccessibility-Swift.h"
+}

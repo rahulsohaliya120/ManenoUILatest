@@ -1,0 +1,24 @@
+{
+  "name": "ManenoAccessibility",
+  "version": "1.0.4",
+  "summary": "ManenoAccessibility.",
+  "description": "A short description of ManenoAccessibility.ManenoAccessibility",
+  "homepage": "https://Antalinka@bitbucket.org/maneno/maneno-accessibility.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Antalinka": "yantalinka@gmail.com"
+  },
+  "source": {
+    "git": "https://Antalinka@bitbucket.org/maneno/maneno-accessibility.git",
+    "tag": "1.0.4"
+  },
+  "platforms": {
+    "ios": "11.2"
+  },
+  "swift_versions": "5.0",
+  "source_files": "ManenoAccessibility/Classes/**/*",
+  "swift_version": "5.0"
+}

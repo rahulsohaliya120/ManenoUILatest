@@ -1,0 +1,8 @@
+use_frameworks!
+
+target 'ManenoUI_Example' do
+  pod 'lottie-ios'
+#  pod "FlagPhoneNumber"
+  pod 'ManenoUI', :path => '../'
+  pod 'ManenoAccessibility', :git => 'https://bitbucket.org/maneno/maneno-accessibility.git'
+end

@@ -1,0 +1,10 @@
+framework module ManenoAccessibility {
+  umbrella header "ManenoAccessibility-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module ManenoAccessibility.__Swift {
+  exclude header "ManenoAccessibility-Swift.h"
+}

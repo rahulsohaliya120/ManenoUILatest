@@ -1,0 +1,26 @@
+Target dependency graph (9 targets)
+Target 'Pods-ManenoUI_Example' in project 'Pods'
+➜ Explicit dependency on target 'ManenoAccessibility' in project 'Pods'
+➜ Explicit dependency on target 'ManenoUI' in project 'Pods'
+➜ Explicit dependency on target 'PINCache' in project 'Pods'
+➜ Explicit dependency on target 'PINOperation' in project 'Pods'
+➜ Explicit dependency on target 'PINRemoteImage' in project 'Pods'
+➜ Explicit dependency on target 'Texture' in project 'Pods'
+➜ Explicit dependency on target 'lottie-ios' in project 'Pods'
+Target 'lottie-ios' in project 'Pods' (no dependencies)
+Target 'ManenoUI' in project 'Pods'
+➜ Explicit dependency on target 'ManenoAccessibility' in project 'Pods'
+➜ Explicit dependency on target 'ManenoUI-ManenoUI' in project 'Pods'
+➜ Explicit dependency on target 'Texture' in project 'Pods'
+Target 'ManenoUI-ManenoUI' in project 'Pods'
+➜ Implicit dependency on target 'Texture' in project 'Pods' via options '-framework AsyncDisplayKit' in build setting 'OTHER_LDFLAGS'
+➜ Implicit dependency on target 'ManenoAccessibility' in project 'Pods' via options '-framework ManenoAccessibility' in build setting 'OTHER_LDFLAGS'
+Target 'Texture' in project 'Pods'
+➜ Explicit dependency on target 'PINRemoteImage' in project 'Pods'
+Target 'PINRemoteImage' in project 'Pods'
+➜ Explicit dependency on target 'PINCache' in project 'Pods'
+➜ Explicit dependency on target 'PINOperation' in project 'Pods'
+Target 'PINCache' in project 'Pods'
+➜ Explicit dependency on target 'PINOperation' in project 'Pods'
+Target 'PINOperation' in project 'Pods' (no dependencies)
+Target 'ManenoAccessibility' in project 'Pods' (no dependencies)

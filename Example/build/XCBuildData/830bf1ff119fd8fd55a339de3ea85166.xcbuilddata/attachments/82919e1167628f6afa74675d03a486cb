@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Debug-iphonesimulator/ManenoUI/ManenoUI.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoUI.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Debug-iphonesimulator/ManenoUI/ManenoUI.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "ManenoUI-Swift.h",
+      "external-contents": "/Users/dreamworld/Downloads/maneno-maneno-v2-ui-kit-981ea5a66ad1/Example/build/Pods.build/Debug-iphonesimulator/ManenoUI.build/unextended-interface-header.h",
+    }]
+  }]
+}

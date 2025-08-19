@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="uid-jT-uyb">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Maneno Tab BarVC-->
+        <scene sceneID="xKM-jJ-N6d">
+            <objects>
+                <tabBarController id="bEd-zM-RAX" customClass="ManenoTabBarVC" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="WtK-U3-eHI" customClass="ManenoTabBar" customModule="ManenoUI">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <outlet property="manenoTabBar" destination="WtK-U3-eHI" id="vfV-zm-Ah7"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zFy-Ph-btI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2228" y="-663"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="0CR-8T-azx">
+            <objects>
+                <navigationController id="MQt-kF-2vL" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="hAG-PO-XCt">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="ci9-XP-HuM" kind="relationship" relationship="rootViewController" id="bNa-ou-ecv"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fg1-pd-Tc1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-633" y="90"/>
+        </scene>
+        <!--Quiz View Controller-->
+        <scene sceneID="l5g-Hn-6St">
+            <objects>
+                <viewController storyboardIdentifier="QuizViewController" id="ci9-XP-HuM" customClass="QuizViewController" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="WSR-y3-NTz"/>
+                        <viewControllerLayoutGuide type="bottom" id="1rU-49-ade"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="FA3-cr-dMk">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ciq-Xw-TsZ" customClass="QuizProgressBarView" customModule="ManenoUI">
+                                <rect key="frame" x="38" y="44" width="299" height="90"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="90" id="wsI-7y-OkF"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="center" translatesAutoresizingMaskIntoConstraints="NO" id="M4e-HP-Cna">
+                                <rect key="frame" x="34" y="174" width="307" height="425"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FJe-a8-WU7">
+                                        <rect key="frame" x="255" y="40" width="20" height="345"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="quiz_dragon_bg" translatesAutoresizingMaskIntoConstraints="NO" id="Zgv-CT-kem">
+                                                <rect key="frame" x="0.0" y="0.0" width="20" height="345"/>
+                                            </imageView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7gs-24-CYC" customClass="CircleProgressIndicatorView" customModule="ManenoUI">
+                                                <rect key="frame" x="22" y="251" width="72" height="72"/>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" secondItem="7gs-24-CYC" secondAttribute="height" multiplier="1:1" id="dmr-NX-2ZL"/>
+                                                    <constraint firstAttribute="height" constant="72" id="y7f-t9-dWl"/>
+                                                </constraints>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kod-zg-tCR">
+                                                <rect key="frame" x="22" y="251" width="72" height="72"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="Zgv-CT-kem" firstAttribute="leading" secondItem="FJe-a8-WU7" secondAttribute="leading" id="2qD-h3-IZR"/>
+                                            <constraint firstAttribute="trailing" secondItem="Zgv-CT-kem" secondAttribute="trailing" id="4p5-F6-Wsb"/>
+                                            <constraint firstItem="7gs-24-CYC" firstAttribute="top" secondItem="Kod-zg-tCR" secondAttribute="top" id="Ie8-20-LuA"/>
+                                            <constraint firstItem="7gs-24-CYC" firstAttribute="trailing" secondItem="Kod-zg-tCR" secondAttribute="trailing" id="KVA-Se-ADM"/>
+                                            <constraint firstAttribute="bottom" secondItem="Zgv-CT-kem" secondAttribute="bottom" id="W58-EL-HE2"/>
+                                            <constraint firstItem="Zgv-CT-kem" firstAttribute="top" secondItem="FJe-a8-WU7" secondAttribute="top" id="WcP-hf-w05"/>
+                                            <constraint firstAttribute="bottom" secondItem="7gs-24-CYC" secondAttribute="bottom" constant="22" id="Zf3-in-JBO"/>
+                                            <constraint firstItem="7gs-24-CYC" firstAttribute="leading" secondItem="Kod-zg-tCR" secondAttribute="leading" id="bAb-Ea-A2i"/>
+                                            <constraint firstItem="7gs-24-CYC" firstAttribute="leading" secondItem="FJe-a8-WU7" secondAttribute="leading" constant="22" id="dc3-if-IER"/>
+                                            <constraint firstAttribute="width" constant="20" id="heM-b2-ei9"/>
+                                            <constraint firstItem="7gs-24-CYC" firstAttribute="bottom" secondItem="Kod-zg-tCR" secondAttribute="bottom" id="tbS-fM-nrs"/>
+                                        </constraints>
+                                    </view>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="AxJ-DZ-yqj">
+                                        <rect key="frame" x="32" y="40" width="203" height="345"/>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="FJe-a8-WU7" secondAttribute="trailing" constant="32" id="7PZ-Ih-fR6"/>
+                                    <constraint firstItem="FJe-a8-WU7" firstAttribute="leading" secondItem="AxJ-DZ-yqj" secondAttribute="trailing" constant="20" id="8FX-Zt-7CW"/>
+                                    <constraint firstItem="AxJ-DZ-yqj" firstAttribute="leading" secondItem="M4e-HP-Cna" secondAttribute="leading" constant="32" id="FSd-3s-5RM"/>
+                                    <constraint firstItem="FJe-a8-WU7" firstAttribute="top" secondItem="M4e-HP-Cna" secondAttribute="top" constant="40" id="WJD-bq-MSL"/>
+                                    <constraint firstItem="FJe-a8-WU7" firstAttribute="bottom" secondItem="AxJ-DZ-yqj" secondAttribute="bottom" id="ZHZ-Fn-7cV"/>
+                                    <constraint firstItem="FJe-a8-WU7" firstAttribute="centerY" secondItem="M4e-HP-Cna" secondAttribute="centerY" id="aar-sl-F9k"/>
+                                    <constraint firstItem="FJe-a8-WU7" firstAttribute="top" secondItem="AxJ-DZ-yqj" secondAttribute="top" id="sba-7u-uBT"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" name="manenoUI_color_Sail"/>
+                        <constraints>
+                            <constraint firstItem="M4e-HP-Cna" firstAttribute="top" secondItem="ciq-Xw-TsZ" secondAttribute="bottom" constant="40" id="0e0-Pr-Z66"/>
+                            <constraint firstItem="ciq-Xw-TsZ" firstAttribute="left" secondItem="FA3-cr-dMk" secondAttribute="left" constant="38" id="UD6-vS-Nsc"/>
+                            <constraint firstItem="ciq-Xw-TsZ" firstAttribute="centerX" secondItem="FA3-cr-dMk" secondAttribute="centerX" id="Xtg-F4-dsa"/>
+                            <constraint firstItem="ciq-Xw-TsZ" firstAttribute="top" secondItem="WSR-y3-NTz" secondAttribute="bottom" id="Yhb-IE-sZu"/>
+                            <constraint firstItem="1rU-49-ade" firstAttribute="top" secondItem="M4e-HP-Cna" secondAttribute="bottom" constant="68" id="bzx-Ba-Hgm"/>
+                            <constraint firstItem="M4e-HP-Cna" firstAttribute="leading" secondItem="FA3-cr-dMk" secondAttribute="leading" constant="34" id="oId-qe-Neg"/>
+                            <constraint firstItem="M4e-HP-Cna" firstAttribute="centerX" secondItem="FA3-cr-dMk" secondAttribute="centerX" id="pXU-Ga-vKi"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Xt8-Md-j3Y"/>
+                    <connections>
+                        <outlet property="circleProgressView" destination="7gs-24-CYC" id="llA-fa-yps"/>
+                        <outlet property="contentView" destination="M4e-HP-Cna" id="wg1-rR-Sdo"/>
+                        <outlet property="dragonContainerView" destination="FJe-a8-WU7" id="Det-Ci-vsB"/>
+                        <outlet property="progressBarView" destination="ciq-Xw-TsZ" id="Sl6-2i-TmG"/>
+                        <outlet property="timerLabel" destination="Kod-zg-tCR" id="b4W-1O-G4A"/>
+                        <outlet property="verticalStackView" destination="AxJ-DZ-yqj" id="Zz5-og-xP1"/>
+                        <outlet property="widthDragonContainerConstraint" destination="heM-b2-ei9" id="Lx9-Bv-Jzh"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OPW-I0-kaD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="196" y="89.505247376311857"/>
+        </scene>
+        <!--Root View Controller-->
+        <scene sceneID="1t3-eI-JTg">
+            <objects>
+                <tableViewController id="0Vp-PU-x6l" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" title="Root View Controller" id="2Vu-MR-lNs"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="UtM-f6-wyo" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="170" y="866"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="zUK-tC-RzF">
+            <objects>
+                <navigationController id="fVb-dD-6Vn" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="IEc-lK-rXR">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="0Vp-PU-x6l" kind="relationship" relationship="rootViewController" id="db5-rP-Ybq"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pqL-yg-VXc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-751" y="866"/>
+        </scene>
+        <!--Settings Tab Bar Controller-->
+        <scene sceneID="mMQ-8q-HTD">
+            <objects>
+                <tabBarController id="3qY-kt-uyf" customClass="SettingsTabBarController" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="vNW-Ji-D50" customClass="ManenoSettingsTabBar" customModule="ManenoUI">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <outlet property="manenoTabBar" destination="vNW-Ji-D50" id="zOw-bv-HE7"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z8F-bY-v20" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1231" y="-691"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="cs6-eI-hoT">
+            <objects>
+                <viewController id="ift-mh-Nrp" customClass="ViewController" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="wBO-G2-yis"/>
+                        <viewControllerLayoutGuide type="bottom" id="PFK-KT-iOY"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="COQ-0M-olc">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JQH-gz-4Ao">
+                                <rect key="frame" x="164.5" y="10" width="46" height="30"/>
+                                <state key="normal" title="Button"/>
+                                <connections>
+                                    <action selector="onButton:" destination="ift-mh-Nrp" eventType="touchUpInside" id="xsq-Bx-gDH"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" red="0.1133330837" green="0.55298060179999997" blue="0.79205638170000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="JQH-gz-4Ao" firstAttribute="centerX" secondItem="COQ-0M-olc" secondAttribute="centerX" id="bZ4-dA-AEg"/>
+                            <constraint firstItem="JQH-gz-4Ao" firstAttribute="top" secondItem="wBO-G2-yis" secondAttribute="bottom" constant="10" id="cPB-pH-Emj"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YS5-ss-N6D" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="222" y="-663"/>
+        </scene>
+        <!--Details View Controller-->
+        <scene sceneID="8i8-pR-ZSd">
+            <objects>
+                <viewController restorationIdentifier="DetailsViewController" storyboardIdentifier="DetailsViewController" modalPresentationStyle="fullScreen" id="bJS-vT-Ol5" customClass="DetailsViewController" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="MBv-H4-gLA"/>
+                        <viewControllerLayoutGuide type="bottom" id="OPQ-jI-DCY"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="7KQ-wp-vIL">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ycG-rw-rfC">
+                                <rect key="frame" x="164.5" y="318.5" width="46" height="30"/>
+                                <state key="normal" title="Button"/>
+                                <connections>
+                                    <action selector="onButton:" destination="bJS-vT-Ol5" eventType="touchUpInside" id="xDK-F7-yfc"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemTealColor"/>
+                        <constraints>
+                            <constraint firstItem="ycG-rw-rfC" firstAttribute="centerY" secondItem="7KQ-wp-vIL" secondAttribute="centerY" id="83q-G0-n7v"/>
+                            <constraint firstItem="ycG-rw-rfC" firstAttribute="centerX" secondItem="7KQ-wp-vIL" secondAttribute="centerX" id="P1e-ak-9UT"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="ICA-MQ-XW5"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CId-fC-TP1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="873" y="-663"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="CAP-qH-koH">
+            <objects>
+                <navigationController id="uid-jT-uyb" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="vMH-gc-2pA">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="bOp-sw-Cvg" kind="relationship" relationship="rootViewController" id="BQv-fm-det"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="k6n-93-4UM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-751" y="1612"/>
+        </scene>
+        <!--TableVC-->
+        <scene sceneID="yQ0-gp-CyN">
+            <objects>
+                <viewController storyboardIdentifier="TableVC" id="bOp-sw-Cvg" customClass="TableVC" customModule="ManenoUI_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="gxW-kA-i0K"/>
+                        <viewControllerLayoutGuide type="bottom" id="fOf-nR-5nT"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="Kgh-EY-cfs">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="UGv-cl-eLG">
+                                <rect key="frame" x="0.0" y="44" width="375" height="623"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="UGv-cl-eLG" secondAttribute="trailing" id="7r3-WT-oJq"/>
+                            <constraint firstItem="fOf-nR-5nT" firstAttribute="top" secondItem="UGv-cl-eLG" secondAttribute="bottom" id="8Rt-pQ-l0X"/>
+                            <constraint firstItem="UGv-cl-eLG" firstAttribute="top" secondItem="gxW-kA-i0K" secondAttribute="bottom" id="BXx-vY-htL"/>
+                            <constraint firstItem="UGv-cl-eLG" firstAttribute="leading" secondItem="Kgh-EY-cfs" secondAttribute="leading" id="z5u-CX-Zqv"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Pfq-7c-W6e"/>
+                    <connections>
+                        <outlet property="tableView" destination="UGv-cl-eLG" id="hQE-BF-wbI"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="T0W-P1-LWF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="146" y="1614"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="quiz_dragon_bg" width="519" height="552"/>
+        <namedColor name="manenoUI_color_Sail">
+            <color red="0.70999997854232788" green="0.87099999189376831" blue="0.98400002717971802" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.18823529411764706" green="0.69019607843137254" blue="0.7803921568627451" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

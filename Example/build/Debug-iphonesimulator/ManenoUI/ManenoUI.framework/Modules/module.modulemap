@@ -1,0 +1,11 @@
+framework module ManenoUI {
+  umbrella header "ManenoUI-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module ManenoUI.Swift {
+  header "ManenoUI-Swift.h"
+  requires objc
+}

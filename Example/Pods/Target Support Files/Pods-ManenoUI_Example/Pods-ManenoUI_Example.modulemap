@@ -1,0 +1,6 @@
+framework module Pods_ManenoUI_Example {
+  umbrella header "Pods-ManenoUI_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

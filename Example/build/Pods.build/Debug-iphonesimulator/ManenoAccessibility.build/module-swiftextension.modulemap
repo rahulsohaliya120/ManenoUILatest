@@ -1,0 +1,5 @@
+
+module ManenoAccessibility.Swift {
+  header "ManenoAccessibility-Swift.h"
+  requires objc
+}

@@ -1,0 +1,6 @@
+framework module ManenoAccessibility {
+  umbrella header "ManenoAccessibility-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,10 @@
+framework module ManenoUI {
+  umbrella header "ManenoUI-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module ManenoUI.__Swift {
+  exclude header "ManenoUI-Swift.h"
+}

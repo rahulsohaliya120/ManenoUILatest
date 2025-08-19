@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Baloo-Regular.ttf">
+            <string>Baloo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CoinCountView" customModule="ManenoUI" customModuleProvider="target">
+            <connections>
+                <outlet property="coinCountLabel" destination="s3S-Sz-EEt" id="n1V-Le-pdh"/>
+                <outlet property="coinCountView" destination="Vm1-KB-ZqY" id="ssg-4k-6h0"/>
+                <outlet property="imageView" destination="a7Q-6u-YpS" id="fKg-Kl-bbt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="197" height="188"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="a7Q-6u-YpS">
+                    <rect key="frame" x="5" y="5" width="187" height="178"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Vm1-KB-ZqY" customClass="RoundedView" customModule="ManenoUI" customModuleProvider="target">
+                    <rect key="frame" x="98.666666666666657" y="-13" width="102.66666666666666" height="103"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="7" translatesAutoresizingMaskIntoConstraints="NO" id="s3S-Sz-EEt">
+                            <rect key="frame" x="2" y="2" width="98.666666666666671" height="99"/>
+                            <fontDescription key="fontDescription" name="Baloo" family="Baloo" pointSize="13"/>
+                            <color key="textColor" name="manenoUI_color_orange"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="s3S-Sz-EEt" firstAttribute="leading" secondItem="Vm1-KB-ZqY" secondAttribute="leading" constant="2" id="28p-3g-jsq"/>
+                        <constraint firstItem="s3S-Sz-EEt" firstAttribute="centerX" secondItem="Vm1-KB-ZqY" secondAttribute="centerX" id="CBC-SM-Ta1"/>
+                        <constraint firstItem="s3S-Sz-EEt" firstAttribute="centerY" secondItem="Vm1-KB-ZqY" secondAttribute="centerY" id="MGl-QY-dvO"/>
+                        <constraint firstAttribute="width" secondItem="Vm1-KB-ZqY" secondAttribute="height" multiplier="1:1" id="aIc-54-VVG"/>
+                        <constraint firstItem="s3S-Sz-EEt" firstAttribute="top" secondItem="Vm1-KB-ZqY" secondAttribute="top" constant="2" id="cfq-lS-RSi"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Vm1-KB-ZqY" firstAttribute="width" secondItem="Vm1-KB-ZqY" secondAttribute="height" multiplier="1:1" id="2rV-5X-PIL"/>
+                <constraint firstItem="Vm1-KB-ZqY" firstAttribute="leading" secondItem="a7Q-6u-YpS" secondAttribute="centerX" id="3xq-wi-YPb"/>
+                <constraint firstItem="Vm1-KB-ZqY" firstAttribute="width" secondItem="a7Q-6u-YpS" secondAttribute="width" multiplier="0.55" id="4gy-md-Bzs"/>
+                <constraint firstItem="a7Q-6u-YpS" firstAttribute="centerY" secondItem="Vm1-KB-ZqY" secondAttribute="bottom" constant="4" id="8x0-9V-WMC"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="a7Q-6u-YpS" secondAttribute="trailing" constant="5" id="Cz7-XA-0pF"/>
+                <constraint firstItem="Vm1-KB-ZqY" firstAttribute="width" secondItem="Vm1-KB-ZqY" secondAttribute="height" multiplier="1:1" id="Guh-0o-3HZ"/>
+                <constraint firstItem="a7Q-6u-YpS" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="5" id="WBN-eo-5yw"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="a7Q-6u-YpS" secondAttribute="bottom" constant="5" id="j59-Nw-EFD"/>
+                <constraint firstItem="a7Q-6u-YpS" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="5" id="rsV-Ds-93e"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-322.46376811594206" y="436.95652173913049"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="manenoUI_color_orange">
+            <color red="0.84299999475479126" green="0.3529999852180481" blue="0.10199999809265137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="136" id="tUy-wi-xSy" customClass="ChallengeCell" customModule="ManenoUI" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="402" height="76"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="tUy-wi-xSy" id="L32-If-8MA">
+                <rect key="frame" x="0.0" y="0.0" width="402" height="76"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zMu-2j-C1L">
+                        <rect key="frame" x="24" y="12" width="354" height="52"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="24" translatesAutoresizingMaskIntoConstraints="NO" id="mlh-wG-OIm">
+                        <rect key="frame" x="48" y="12" width="117.5" height="52"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="XOb-dK-DU4" customClass="NetworkImageView" customModule="ManenoUI" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="52" height="52"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="XOb-dK-DU4" secondAttribute="height" multiplier="1:1" id="0xO-c1-KN6"/>
+                                    <constraint firstAttribute="height" constant="52" id="q31-RH-4Dj"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wih-3G-0RF">
+                                <rect key="frame" x="76" y="16" width="41.5" height="20.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="zMu-2j-C1L" firstAttribute="centerX" secondItem="L32-If-8MA" secondAttribute="centerX" id="B5R-hc-hda"/>
+                    <constraint firstItem="zMu-2j-C1L" firstAttribute="leading" secondItem="L32-If-8MA" secondAttribute="leading" constant="24" id="CdW-Qu-Uoh"/>
+                    <constraint firstItem="zMu-2j-C1L" firstAttribute="centerY" secondItem="L32-If-8MA" secondAttribute="centerY" id="PFs-5C-aS1"/>
+                    <constraint firstAttribute="bottom" secondItem="zMu-2j-C1L" secondAttribute="bottom" constant="12" id="X8A-1W-miQ"/>
+                    <constraint firstItem="mlh-wG-OIm" firstAttribute="leading" secondItem="zMu-2j-C1L" secondAttribute="leading" constant="24" id="ZKg-TM-UpF"/>
+                    <constraint firstItem="mlh-wG-OIm" firstAttribute="centerY" secondItem="zMu-2j-C1L" secondAttribute="centerY" id="cMh-fu-SYc"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="bgView" destination="zMu-2j-C1L" id="SeY-uV-phO"/>
+                <outlet property="nameLabel" destination="wih-3G-0RF" id="cL2-La-arW"/>
+                <outlet property="userPicImageView" destination="XOb-dK-DU4" id="Akd-hE-TYH"/>
+            </connections>
+            <point key="canvasLocation" x="252.17391304347828" y="119.86607142857142"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
